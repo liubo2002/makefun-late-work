@@ -3,7 +3,7 @@
 Writes the one-line excuse to /output/entry.txt.
 """
 
-ENTRY = "Sorry I'm late — my Roomba got trapped under the couch, and I couldn't leave a coworker behind."
+ENTRY = "Sorry I'm late — my landlord's goat escaped, and I spent forty minutes negotiating hostage terms through a garden hose."
 
 
 def main() -> None:
